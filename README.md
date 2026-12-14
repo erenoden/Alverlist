@@ -61,3 +61,5 @@ Liste verileri mevcut sürümde tarayıcının yerel depolama alanında tutulur.
 ## 📄 Lisans
 
 Bu depoda belirtilen lisans koşulları geçerlidir. Lisans dosyasını inceleyin.
+
+Projelerin açık kaynak olmasını ve başkalarının geliştirmesini istiyorsan.
