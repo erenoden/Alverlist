@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alisveris-listesi-v2';
+const CACHE_NAME = 'alverlist-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,7 +6,6 @@ const ASSETS_TO_CACHE = [
   './icon.png'
 ];
 
-// Kurulum: Temel uygulama dosyalarını önbelleğe al
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
@@ -16,7 +15,6 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
 });
 
-// Aktivasyon: Eski önbellek sürümlerini temizle
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((cacheNames) => {
@@ -32,7 +30,6 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// İstek Yakalama: Önce önbellekten sun, yoksa ağdan çek ve kaydet
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
